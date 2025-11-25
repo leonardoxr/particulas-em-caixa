@@ -1,0 +1,17 @@
+# Language detection
+*.c linguist-language=C
+*.h linguist-language=C
+
+# Documentation
+*.md linguist-documentation
+
+# Text file line endings
+*.c text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Archives
+*.zip binary
+*.tar binary
+*.gz binary
